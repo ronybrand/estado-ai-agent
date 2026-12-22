@@ -5,7 +5,7 @@
 	<parent>
 		<groupId>org.springframework.boot</groupId>
 		<artifactId>spring-boot-starter-parent</artifactId>
-		<version>4.2.0</version>
+		<version>4.2.1</version>
 		<relativePath/> <!-- lookup parent from repository -->
 	</parent>
 	<groupId>com.github.rony.estado</groupId>
@@ -28,7 +28,7 @@
 	</scm>
 	<properties>
 		<java.version>25</java.version>
-		<spring-ai.version>2.1.0</spring-ai.version>
+		<spring-ai.version>2.1.1</spring-ai.version>
 		<bucket4j.version>8.23.0</bucket4j.version>
 	</properties>
 
@@ -66,12 +66,12 @@
 			<dependency>
 				<groupId>com.fasterxml.jackson.core</groupId>
 				<artifactId>jackson-databind</artifactId>
-				<version>2.23.0</version>
+				<version>2.23.1</version>
 			</dependency>
 			<dependency>
 				<groupId>com.fasterxml.jackson.core</groupId>
 				<artifactId>jackson-core</artifactId>
-				<version>2.23.0</version>
+				<version>2.23.1</version>
 			</dependency>
 			<!-- jackson-annotations usa versionamento so de minor (2.22, sem
 			     patch) - precisa bater com o minor de core/databind acima
@@ -86,12 +86,12 @@
 			<dependency>
 				<groupId>tools.jackson.core</groupId>
 				<artifactId>jackson-databind</artifactId>
-				<version>3.3.0</version>
+				<version>3.3.1</version>
 			</dependency>
 			<dependency>
 				<groupId>tools.jackson.core</groupId>
 				<artifactId>jackson-core</artifactId>
-				<version>3.3.0</version>
+				<version>3.3.1</version>
 			</dependency>
 			<dependency>
 				<groupId>org.jetbrains.kotlin</groupId>
@@ -114,7 +114,7 @@
 			<dependency>
 				<groupId>com.google.protobuf</groupId>
 				<artifactId>protobuf-java</artifactId>
-				<version>4.37.0</version>
+				<version>4.37.1</version>
 			</dependency>
 			<!-- logback-classic e logback-core precisam ser da MESMA versao -
 			     sem o override do -core aqui, o -classic 1.6.3 quebra o boot
@@ -123,12 +123,12 @@
 			<dependency>
 				<groupId>ch.qos.logback</groupId>
 				<artifactId>logback-classic</artifactId>
-				<version>1.6.8</version>
+				<version>1.6.10</version>
 			</dependency>
 			<dependency>
 				<groupId>ch.qos.logback</groupId>
 				<artifactId>logback-core</artifactId>
-				<version>1.6.8</version>
+				<version>1.6.10</version>
 			</dependency>
 			<dependency>
 				<groupId>org.hibernate.validator</groupId>
@@ -225,7 +225,7 @@
 					<path>
 						<groupId>org.springframework.boot</groupId>
 						<artifactId>spring-boot-configuration-processor</artifactId>
-						<version>4.2.0</version>
+						<version>4.2.1</version>
 					</path>
 				</annotationProcessorPaths>
 			</configuration>
